@@ -1,0 +1,2 @@
+# Geat
+Tüm sınıf 
